@@ -1,28 +1,4 @@
-/* input[type="text"], input[type="password"]{
-    padding: 10px;
-    border-radius: 20px;
-    border: 2px solid #4CAF50;   
-    color: blue;                 
-    width: 250px;
-}
-
-
-button {
-    background-color: #4CAF50;  
-    color: white;               
-    padding: 10px 20px;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-}
-button:hover {
-    background-color: darkgreen;
-}
-
-
-
- */
- *{
+*{
     margin : 0;
     padding: 0;
     box-sizing: border-box;
@@ -108,11 +84,11 @@ li{
     color: #d35400;
 }
 
-/* HERO SECTION */
+/* HERO SECTION - FIXED PATHS */
 
 .hero {
     height: 100vh;
-    background: url(Images\ /banner.png) center/cover no-repeat;
+    background: url(Images/banner.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -122,7 +98,7 @@ li{
 
 .cake-hero {
     height: 100vh;
-    background: url(Images\ /cake-background.png) center/cover no-repeat;
+    background: url(Images/cake-background.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -132,7 +108,7 @@ li{
 
 .x-hero {
     height: 100vh;
-    background: url(Images\ /x-salad.png) center/cover no-repeat;
+    background: url(Images/x-salad.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -142,7 +118,7 @@ li{
 
 .sandwich-hero {
     height: 100vh;
-    background: url(Images\ /sandwich-background.png) center/cover no-repeat;
+    background: url(Images/sandwich-background.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -152,7 +128,7 @@ li{
 
 .z-hero {
     height: 100vh;
-    background: url(Images\ /z-puff.png) center/cover no-repeat;
+    background: url(Images/z-puff.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -162,7 +138,7 @@ li{
 
 .bread-hero {
     height: 100vh;
-    background: url(Images\ /bread-background.png) center/cover no-repeat;
+    background: url(Images/bread-background.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -172,7 +148,7 @@ li{
 
 .snack-hero {
     height: 100vh;
-    background: url(Images\ /snakes-background.png) center/cover no-repeat;
+    background: url(Images/snakes-background.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -182,7 +158,7 @@ li{
 
 .donut-hero {
     height: 100vh;
-    background: url(Images\ /donut-background.png) center/cover no-repeat;
+    background: url(Images/donut-background.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -192,7 +168,7 @@ li{
 
 .Nimko-hero {
     height: 100vh;
-    background: url(Images\ /nimko-background.png) center/cover no-repeat;
+    background: url(Images/nimko-background.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -202,7 +178,7 @@ li{
 
 .pizza-hero {
     height: 100vh;
-    background: url(Images\ /pizza-background.png) center/cover no-repeat;
+    background: url(Images/pizza-background.png) center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -218,7 +194,7 @@ li{
 }
 
 
-/*  Video  */
+/* Video  */
 .video-container {
     z-index: 1;
     position: relative;
@@ -334,7 +310,7 @@ p {
     display: block;
     bottom: 20;
 }
-/*  Video  */
+/* Video  */
 .video-container {
     z-index: 1;
     position: relative;
